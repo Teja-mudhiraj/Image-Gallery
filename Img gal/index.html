@@ -1,0 +1,303 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Lumina - Image Gallery</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <h2 class="logo">LUMINA<span>.</span></h2>
+
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#gallery">Gallery</a>
+        </div>
+    </nav>
+
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <span class="subtitle">CAPTURE THE MOMENT</span>
+
+            <h1>
+                Explore the Beauty
+                <span>Through Images.</span>
+            </h1>
+
+            <p>
+                Discover a collection of beautiful photographs
+                featuring nature, architecture and wildlife.
+            </p>
+
+            <a href="#gallery" class="explore-btn">
+                Explore Gallery →
+            </a>
+
+        </div>
+
+        <div class="hero-image">
+            <img
+                src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=1000"
+                alt="Beautiful nature landscape">
+        </div>
+
+    </section>
+
+
+    <!-- Gallery Section -->
+    <section class="gallery-section" id="gallery">
+
+        <div class="section-header">
+
+            <div>
+                <span class="subtitle">OUR COLLECTION</span>
+                <h2>Explore Gallery</h2>
+                <p>Beautiful moments captured through photography.</p>
+            </div>
+
+            <input
+                type="search"
+                id="searchInput"
+                placeholder="Search photos..."
+                aria-label="Search photos">
+
+        </div>
+
+
+        <!-- Category Filters -->
+        <div class="filters">
+
+            <button class="filter-btn active" data-filter="all">
+                All
+            </button>
+
+            <button class="filter-btn" data-filter="nature">
+                Nature
+            </button>
+
+            <button class="filter-btn" data-filter="city">
+                Architecture
+            </button>
+
+            <button class="filter-btn" data-filter="animals">
+                Wildlife
+            </button>
+
+        </div>
+
+
+        <!-- Image Grid -->
+        <div class="gallery" id="galleryContainer">
+
+            <!-- Nature -->
+            <div class="gallery-item" data-category="nature" data-title="Mountain Escape">
+                <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=800" alt="Mountain">
+                <div class="image-info">
+                    <span>NATURE</span>
+                    <h3>Mountain Escape</h3>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="nature" data-title="Golden Sunrise">
+                <img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=800" alt="Sunrise">
+                <div class="image-info">
+                    <span>NATURE</span>
+                    <h3>Golden Sunrise</h3>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="nature" data-title="Ocean Waves">
+                <img src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800" alt="Ocean">
+                <div class="image-info">
+                    <span>NATURE</span>
+                    <h3>Ocean Waves</h3>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="nature" data-title="Green Forest">
+                <img src="https://images.unsplash.com/photo-1448375240586-882707db888b?w=800" alt="Forest">
+                <div class="image-info">
+                    <span>NATURE</span>
+                    <h3>Green Forest</h3>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="nature" data-title="Beautiful Waterfall">
+                <img src="https://images.unsplash.com/photo-1432405972618-c60b0225b8f9?w=800" alt="Waterfall">
+                <div class="image-info">
+                    <span>NATURE</span>
+                    <h3>Beautiful Waterfall</h3>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="nature" data-title="Desert Adventure">
+                <img src="https://images.unsplash.com/photo-1509316785289-025f5b846b35?w=800" alt="Desert">
+                <div class="image-info">
+                    <span>NATURE</span>
+                    <h3>Desert Adventure</h3>
+                </div>
+            </div>
+
+
+            <!-- Architecture -->
+            <div class="gallery-item" data-category="city" data-title="City Lights">
+                <img src="https://images.unsplash.com/photo-1519501025264-65ba15a82390?w=800" alt="City">
+                <div class="image-info">
+                    <span>ARCHITECTURE</span>
+                    <h3>City Lights</h3>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="city" data-title="Modern Architecture">
+                <img src="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?w=800" alt="Architecture">
+                <div class="image-info">
+                    <span>ARCHITECTURE</span>
+                    <h3>Modern Architecture</h3>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="city" data-title="New York Streets">
+                <img src="https://images.unsplash.com/photo-1496568816309-51d7c20e3b21?w=800" alt="City streets">
+                <div class="image-info">
+                    <span>ARCHITECTURE</span>
+                    <h3>New York Streets</h3>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="city" data-title="Urban Buildings">
+                <img src="https://images.unsplash.com/photo-1487958449943-2429e8be8625?w=800" alt="Building">
+                <div class="image-info">
+                    <span>ARCHITECTURE</span>
+                    <h3>Urban Buildings</h3>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="city" data-title="City Skyline">
+                <img src="https://images.unsplash.com/photo-1519608487953-e999c86e7455?w=800" alt="Skyline">
+                <div class="image-info">
+                    <span>ARCHITECTURE</span>
+                    <h3>City Skyline</h3>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="city" data-title="Beautiful Streets">
+                <img src="https://images.unsplash.com/photo-1511818966892-d7d671e672a2?w=800" alt="Streets">
+                <div class="image-info">
+                    <span>ARCHITECTURE</span>
+                    <h3>Beautiful Streets</h3>
+                </div>
+            </div>
+
+
+            <!-- Wildlife -->
+            <div class="gallery-item" data-category="animals" data-title="King of the Jungle">
+                <img src="https://images.unsplash.com/photo-1546182990-dffeafbe841d?w=800" alt="Lion">
+                <div class="image-info">
+                    <span>WILDLIFE</span>
+                    <h3>King of the Jungle</h3>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="animals" data-title="Beautiful Birds">
+                <img src="https://images.unsplash.com/photo-1552728089-57bdde30beb3?w=800" alt="Bird">
+                <div class="image-info">
+                    <span>WILDLIFE</span>
+                    <h3>Beautiful Birds</h3>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="animals" data-title="Wild Elephant">
+                <img src="https://images.unsplash.com/photo-1557050543-4d5f4e07ef46?w=800" alt="Elephant">
+                <div class="image-info">
+                    <span>WILDLIFE</span>
+                    <h3>Wild Elephant</h3>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="animals" data-title="Beautiful Deer">
+                <img src="https://images.unsplash.com/photo-1484406566174-9da000fda645?w=800" alt="Deer">
+                <div class="image-info">
+                    <span>WILDLIFE</span>
+                    <h3>Beautiful Deer</h3>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="animals" data-title="Wild Fox">
+                <img src="https://images.unsplash.com/photo-1474511320723-9a56873867b5?w=800" alt="Fox">
+                <div class="image-info">
+                    <span>WILDLIFE</span>
+                    <h3>Wild Fox</h3>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="animals" data-title="Majestic Tiger">
+                <img src="https://images.unsplash.com/photo-1561731216-c3a4d99437d5?w=800" alt="Tiger">
+                <div class="image-info">
+                    <span>WILDLIFE</span>
+                    <h3>Majestic Tiger</h3>
+                </div>
+            </div>
+
+        </div>
+
+        <p id="noResults">No images found.</p>
+
+        <p class="image-count" id="imageCount"></p>
+
+    </section>
+
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+
+        <button class="close-btn" id="closeBtn">&times;</button>
+
+        <button class="nav-btn prev-btn" id="prevBtn">
+            &#10094;
+        </button>
+
+        <div class="lightbox-content">
+
+            <img id="lightboxImage" src="" alt="">
+
+            <h3 id="lightboxTitle"></h3>
+
+            <p id="lightboxCounter"></p>
+
+        </div>
+
+        <button class="nav-btn next-btn" id="nextBtn">
+            &#10095;
+        </button>
+
+    </div>
+
+
+    <!-- Footer -->
+    <footer>
+        <h2>LUMINA<span>.</span></h2>
+
+        <p>Capturing beautiful moments, one picture at a time.</p>
+
+        <p class="copyright">
+            © 2026 Lumina Image Gallery. All Rights Reserved.
+        </p>
+    </footer>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
